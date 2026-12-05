@@ -1,4 +1,4 @@
-<p align="center">
+  <p align="center">
   <img src="assets/cover.jpg" alt="AXguard by AwareXone — open-source AI security tool to scan and fix vulnerabilities in vibe-coded apps before you ship" width="100%"/>
 </p>
 
